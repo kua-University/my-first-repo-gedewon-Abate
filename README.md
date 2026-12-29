@@ -1,3 +1,5 @@
-# My First Repository
-This is my first GitHub project.
-This is my first GitHub project.
+## Team Members
+1. Gedewon Abate
+2. Henok Sebsibe
+3. Habib Abdi
+4. Habessiluass Berahan
